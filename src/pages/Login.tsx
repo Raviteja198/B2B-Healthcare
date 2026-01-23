@@ -76,6 +76,7 @@ const Login: React.FC = () => {
             <input
               id="email"
               type="email"
+              placeholder='Enter your email'
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               style={{
